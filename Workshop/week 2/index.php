@@ -1,11 +1,9 @@
-<?php
 
+<?php
 require_once 'functions.php';
 
-
-// COURSE DATA
+// All course details are stored in one array
 $featuredCourses = [
-
     [
         "title" => "Web Development",
         "description" => "Learn the basics of HTML, CSS and creating websites.",
@@ -41,38 +39,31 @@ $featuredCourses = [
             "Length" => "5 weeks"
         ]
     ]
-
 ];
 
 
-// ARRAY FUNCTIONS
+// Get only beginner courses
 $beginnerCourses = getCoursesByLevel($featuredCourses, "Beginner");
 
+// Create course summary list
 $courseSummaries = getCourseSummaries($featuredCourses);
 
+// Calculate total study time
 $totalWeeks = getTotalWeeks($featuredCourses);
 
 ?>
-
 
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
-
     <meta charset="UTF-8">
-
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Learnix | Student Learning Platform</title>
-
     <link rel="stylesheet" href="style.css">
-
 </head>
 
-
 <body>
-
 
 <!-- HEADER -->
 <header class="site-header" id="home">
@@ -111,7 +102,6 @@ $totalWeeks = getTotalWeeks($featuredCourses);
 
     <div class="main-content">
 
-
         <!-- WELCOME SECTION -->
         <section class="welcome" id="about">
 
@@ -145,7 +135,6 @@ $totalWeeks = getTotalWeeks($featuredCourses);
             </figure>
 
         </section>
-
 
 
         <!-- POPULAR COURSES -->
@@ -209,7 +198,6 @@ $totalWeeks = getTotalWeeks($featuredCourses);
         </section>
 
 
-
         <!-- BEGINNER COURSES -->
         <section class="content-section">
 
@@ -258,7 +246,6 @@ $totalWeeks = getTotalWeeks($featuredCourses);
         </section>
 
 
-
         <!-- COURSE AT A GLANCE -->
         <section class="content-section glance-section">
 
@@ -287,7 +274,6 @@ $totalWeeks = getTotalWeeks($featuredCourses);
             </p>
 
         </section>
-
 
 
         <!-- RESOURCES SECTION -->
@@ -325,7 +311,6 @@ $totalWeeks = getTotalWeeks($featuredCourses);
                 </li>
 
 
-
                 <li>
 
                     <span class="resource-icon">🎓</span>
@@ -344,7 +329,6 @@ $totalWeeks = getTotalWeeks($featuredCourses);
                     </div>
 
                 </li>
-
 
 
                 <li>
@@ -370,7 +354,6 @@ $totalWeeks = getTotalWeeks($featuredCourses);
             </ul>
 
         </section>
-
 
 
         <!-- MULTIMEDIA SECTION -->
@@ -401,7 +384,6 @@ $totalWeeks = getTotalWeeks($featuredCourses);
                 </article>
 
 
-
                 <article class="media-card">
 
                     <h3>Audio learning</h3>
@@ -429,7 +411,6 @@ $totalWeeks = getTotalWeeks($featuredCourses);
     </div>
 
 
-
     <!-- SIDEBAR -->
     <aside class="sidebar">
 
@@ -448,7 +429,6 @@ $totalWeeks = getTotalWeeks($featuredCourses);
                 <p>Explore the learning materials and begin your learning journey.</p>
 
             </article>
-
 
 
             <article class="announcement">
@@ -533,5 +513,4 @@ $totalWeeks = getTotalWeeks($featuredCourses);
 
 
 </body>
-
 </html>
