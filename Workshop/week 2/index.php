@@ -52,7 +52,7 @@ $courseSummaries = getCourseSummaries($featuredCourses);
 $totalWeeks = getTotalWeeks($featuredCourses);
 
 ?>
-
+    
 <!DOCTYPE html>
 <html lang="en">
 
